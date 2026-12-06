@@ -8,7 +8,7 @@ I have a **B.S. in Statistics & Data Science** (Minor in Computer Science) from 
 ### 💻 Tech Skills
 * **Languages:** R (R Shiny), Python (Pandas), Java, SQL
 * **Cloud & Infrastructure:** Docker, AWS (S3, RDS), MySQL
-* **Tools & Software:** RStudio, VS Code, Eclipse, Jupyter Notebook, Google Colab, Excel, Tableau
+* **Tools & Software:** RStudio, VS Code, Positron, Jupyter Notebook, Google Colab, GitHub, Excel, Tableau
 * **Core Competencies:** Statistical Modeling, Machine Learning, Exploratory Data Analysis, Data Visualization, Data Engineering
 
 ### 📂 Featured Projects
