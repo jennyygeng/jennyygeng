@@ -12,7 +12,7 @@ I have a **B.S. in Statistics & Data Science** (Minor in Computer Science) from 
 * **Core Competencies:** Statistical Modeling, Machine Learning, Exploratory Data Analysis, Data Visualization, Data Engineering
 
 ### 📂 Featured Projects
-* **[Medicare Provider Availability & ACA Marketplace Affordability](https://github.com/jennyygeng/data-science):** Developed an end-to-end Python pipeline integrating 5.2 million healthcare API records with U.S. Census data to analyze insurance affordability and built an interactive marketplace explorer.
+* **[Medicare Provider Availability & ACA Marketplace Affordability](https://github.com/jennyygeng/data-science):** Developed an end-to-end Python pipeline integrating 5.2 million healthcare API records with U.S. Census data to analyze insurance affordability and build an interactive marketplace explorer.
 * **[Clinical Trial Missing Data Simulation Dashboard](https://github.com/jennyygeng/honors-thesis):** Developed an interactive R Shiny dashboard to simulate clinical trial outcomes, implementing statistical modeling to estimate treatment effects under various missing data mechanisms (Honors Thesis).
 * **[Statistically Modeling Housing Prices](https://github.com/jennyygeng/statistical-modeling):** Built a multiple linear regression model in R using backward stepwise selection and AIC optimization to identify key drivers of property values from raw county assessor data.
 * **[Equine Gait & Heart Rate Analysis](https://github.com/jennyygeng/data-driven-discovery):** Processed and synchronized time-series data to analyze gait asymmetry and heart rate variability.
